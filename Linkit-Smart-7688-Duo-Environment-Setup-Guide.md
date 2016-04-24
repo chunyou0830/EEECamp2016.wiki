@@ -1,6 +1,7 @@
 This guide will teach you:
 * How to install the Linkit Smart 7688 Duo driver in Windows
 * How to install the additional board in Arduino IDE.
+
 We will finish the rest of the process next week and test it.
 
 ***This guide is only for NTHUEE 2016 English Camp Teaching Team. Some steps were ignored for complete installation.
