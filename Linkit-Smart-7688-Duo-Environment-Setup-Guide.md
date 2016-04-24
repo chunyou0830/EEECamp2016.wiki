@@ -1,8 +1,10 @@
-***This guide is only for NTHUEE 2016 English Camp Teaching Team. Some steps were ignored for complete installation.***
-
 This guide will teach you:
 * How to install the Linkit Smart 7688 Duo driver in Windows
 * How to install the additional board in Arduino IDE.
+We will finish the rest of the process next week and test it.
+
+***This guide is only for NTHUEE 2016 English Camp Teaching Team. Some steps were ignored for complete installation.
+If you are searching for a complete setup guide, you can reference to the [official document of MediaTek Labs](http://labs.mediatek.com/site/global/developer_tools/mediatek_linkit_smart_7688/get_started/7688_duo/get_hardware_and_software/index.gsp).***
 
 # Part 1. Install the COM port driver
 1. Download the installer to your computer and extract to anywhere you want:
@@ -27,5 +29,3 @@ This guide will teach you:
 1. After the installation is finished, you can close the manager.
 1. You should see the **LinkIt Smart 7688 Duo** option in your 「板子」 if you installed it correctly.
 ![](http://i.imgur.com/K4nEdnm.png)
-
-**We will finish the rest of the process next week and test it.**
