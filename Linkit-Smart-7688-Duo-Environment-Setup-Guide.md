@@ -21,7 +21,7 @@ If you are searching for a complete setup guide, you can reference to the [offic
 # Part 2. Install the Arduino IDE Additional Board Manager
 1. Open your Arduino IDE.
 1. Click 「檔案」→「偏好設定」 or by hot-key: ctrl+comma
-1. Paste the following URL to the "**Additional Boards Manager URLs**" text box:
+1. Paste the following URL to the "**Additional Boards Manager URLs**" text box. (The URL in the picture is wrong)
 `http://download.labs.mediatek.com/package_mtk_linkit_smart_7688_index.json`
 ![](http://i.imgur.com/FAC5rXs.png)
 1. Click 「好」 to save the settings. Click 「工具」→「板子：XXX」→「Board Manager」:
