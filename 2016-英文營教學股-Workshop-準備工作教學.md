@@ -1,5 +1,5 @@
 # 一、範例程式與 LinkIt 驅動程式安裝
-1. 範例教學與驅動程式載點: [載點1](#)
+1. 範例教學與驅動程式載點: [載點1](https://github.com/chunyou0830/EEECamp2016/blob/master/Workshop/EEEC2016_LinkIt_Workshop.zip?raw=true)
 1. 請將下載的 `EEEC2016_LinkIt_Workshop.zip` 檔案解壓縮，裡面應該會有五個資料夾與一個 .inf 檔
 1. 依照連結網頁的指示重新開機：
     * [Windows 8 或 8.1](http://win81stopsign.blogspot.tw/2014/04/win81.html)
