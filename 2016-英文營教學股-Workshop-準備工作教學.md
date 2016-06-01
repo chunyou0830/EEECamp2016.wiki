@@ -27,7 +27,7 @@
 **本 APP 僅限 Android 手機！請直接使用手機進行下列操作**
 
 1. 請開啟手機的 `設定` → `安全性`，並將 `不明來源（允許安裝來源不明的應用程式）` 選項開啟或打勾
-1. 點選本連結下載 .apk 檔案: [載點](https://raw.githubusercontent.com/chunyou0830/EEECamp2016/master/ArduinoDemo/Bluetooth/EEECamp_Car_1_1_2.apk)
+1. 點選本連結下載 .apk 檔案: [載點 Ver.1.1.2](https://raw.githubusercontent.com/chunyou0830/EEECamp2016/master/ArduinoDemo/Bluetooth/EEECamp_Car_1_1_2.apk)
 1. 依照指示安裝 APP
 1. 開啟名稱為 `EEECamp Car` 的 APP。如果可以看到如下畫面，即表示完成
 
